@@ -1,0 +1,5 @@
+names = [[('Asabeneh', 'Yetayeh')], [('David', 'Smith')], [('Donald', 'Trump')], [('Bill', 'Gates')]]
+
+concatenated = [f"{n[0]} {n[1]}" for sub in names for n in sub]
+
+# Output: ['Asabeneh Yetayeh', 'David Smith', 'Donald Trump', 'Bill Gates']

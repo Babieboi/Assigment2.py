@@ -1,0 +1,5 @@
+countries = [[('Finland', 'Helsinki')], [('Sweden', 'Stockholm')], [('Norway', 'Oslo')]]
+
+transformed = [[c[0].upper(), c[0][:3].upper(), c[1].upper()] for sub in countries for c in sub]
+
+# Output: [['FINLAND', 'FIN', 'HELSINKI'], ['SWEDEN', 'SWE', 'STOCKHOLM'], ['NORWAY', 'NOR', 'OSLO']]

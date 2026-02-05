@@ -1,0 +1,5 @@
+countries = [[('Finland', 'Helsinki')], [('Sweden', 'Stockholm')], [('Norway', 'Oslo')]]
+
+list_of_dicts = [{'country': c[0].upper(), 'city': c[1].upper()} for sub in countries for c in sub]
+
+# Output: [{'country': 'FINLAND', 'city': 'HELSINKI'}, ...]

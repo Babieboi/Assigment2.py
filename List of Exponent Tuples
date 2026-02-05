@@ -1,0 +1,2 @@
+# The pattern here is $(n, n^0, n^1, n^2, n^3, n^4, n^5)$.
+powers = [(i, 1, i, i**2, i**3, i**4, i**5) for i in range(11)]
